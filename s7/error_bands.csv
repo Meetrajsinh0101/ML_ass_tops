@@ -1,0 +1,4 @@
+band,count,percentage,rmse_pct_of_mean_units
+under 10 units,23,25.56,10.21
+10 to 25 units,37,41.11,10.21
+over 25 units,30,33.33,10.21

@@ -1,0 +1,10 @@
+{
+  "feature": "hostel_distance_km",
+  "threshold": 6.955555555555556,
+  "direction": "<",
+  "rule": "predict attended = 1 when hostel_distance_km < 6.956",
+  "metrics": {
+    "train_accuracy": 0.6904761904761905,
+    "test_accuracy": 0.7
+  }
+}

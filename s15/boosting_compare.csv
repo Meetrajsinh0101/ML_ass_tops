@@ -1,0 +1,5 @@
+model,train_accuracy,test_accuracy,train_time_s,cv_accuracy_train
+DecisionTree,0.9805,0.7399,0.005,0.801
+RandomForest,0.9805,0.7848,0.722,0.8249
+AdaBoost,0.8234,0.7713,0.146,0.8129
+GradientBoosting,0.9311,0.7937,0.4196,0.8398

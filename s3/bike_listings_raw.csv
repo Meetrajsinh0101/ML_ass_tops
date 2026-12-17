@@ -1,0 +1,401 @@
+brand,fuel,city,condition_grade,age_years,km_driven,price_inr
+Honda,Petrol,Vadodara,Fair,8.0,80751.0,27500
+Royal Enfield,Electric,Vadodara,Fair,2.0,11784.0,119000
+Hero,Petrol,Vadodara,Fair,8.0,117264.0,24000
+Honda,Petrol,Surat,Poor,10.0,69331.0,24500
+Hero,Petrol,Ahmedabad,,5.0,23336.0,40000
+Honda,Petrol,Vadodara,Good,11.0,112327.0,28500
+Royal Enfield,Petrol,Vadodara,Excellent,8.0,65011.0,68500
+Bajaj,Petrol,Ahmedabad,Good,4.0,26722.0,56000
+Hero,Electric,Vadodara,Good,1.0,5966.0,65500
+TVS,Petrol,Vadodara,Fair,10.0,94084.0,22000
+Bajaj,Petrol,Surat,Good,2.0,,57000
+Royal Enfield,Electric,Ahmedabad,Good,2.0,13198.0,136000
+Honda,Petrol,Rajkot,Good,4.0,31804.0,48500
+Honda,Petrol,Rajkot,Poor,5.0,57381.0,39500
+Hero,Electric,Rajkot,Excellent,9.0,74449.0,34000
+TVS,Petrol,Rajkot,Excellent,12.0,266567.0,14500
+TVS,Petrol,Surat,Poor,7.0,44618.0,30000
+Royal Enfield,Petrol,Vadodara,Excellent,10.0,288334.0,42500
+Hero,Electric,Vadodara,Excellent,9.0,79395.0,34500
+Royal Enfield,Petrol,Vadodara,Good,4.0,24713.0,90000
+Hero,Petrol,Ahmedabad,Good,9.0,109825.0,29000
+Bajaj,Petrol,Surat,,1.0,10689.0,71500
+TVS,Petrol,Surat,Excellent,11.0,108960.0,25500
+TVS,Petrol,Rajkot,Excellent,1.0,5224.0,70500
+Bajaj,Electric,Rajkot,Fair,8.0,45543.0,31000
+Honda,Petrol,Vadodara,Good,,8381.0,71000
+Honda,Petrol,Vadodara,Fair,3.0,9780.0,50500
+Royal Enfield,Petrol,Ahmedabad,Fair,1.0,7900.0,113500
+TVS,Petrol,Vadodara,Poor,12.0,77162.0,15500
+Honda,Petrol,Ahmedabad,Poor,9.0,79828.0,27000
+Bajaj,Electric,Ahmedabad,Poor,11.0,,21500
+Hero,Petrol,Ahmedabad,Fair,2.0,7311.0,51500
+,Petrol,Ahmedabad,,2.0,16543.0,69000
+Royal Enfield,Electric,Rajkot,Excellent,4.0,28833.0,114500
+Hero,Petrol,Vadodara,,1.0,5324.0,63000
+TVS,Petrol,Vadodara,Good,8.0,74075.0,30500
+Hero,Petrol,Surat,Good,11.0,57238.0,25000
+Honda,Petrol,Ahmedabad,Good,1.0,4964.0,75500
+Hero,Petrol,Surat,Poor,4.0,20886.0,32000
+Bajaj,Petrol,Ahmedabad,Fair,2.0,10396.0,52000
+Honda,Petrol,Vadodara,,4.0,33703.0,55000
+TVS,Petrol,Vadodara,Excellent,12.0,72107.0,21000
+Royal Enfield,Electric,Surat,Poor,9.0,56154.0,47500
+Honda,Petrol,Surat,Poor,8.0,58089.0,24500
+Bajaj,Petrol,Surat,Poor,6.0,81214.0,28500
+Bajaj,Electric,Vadodara,,6.0,40463.0,38000
+Honda,Petrol,Ahmedabad,Good,10.0,44821.0,32500
+Royal Enfield,Electric,Vadodara,Fair,5.0,40940.0,85000
+,Petrol,Ahmedabad,Excellent,5.0,47418.0,42000
+Honda,Petrol,Surat,Good,7.0,38913.0,41500
+,Petrol,Surat,,,93221.0,26500
+Honda,Petrol,Rajkot,Fair,11.0,34723.0,20500
+Royal Enfield,Electric,Vadodara,Poor,3.0,19773.0,83000
+Bajaj,Petrol,Surat,Fair,4.0,18345.0,47000
+Bajaj,Petrol,Rajkot,Fair,12.0,85512.0,18500
+Bajaj,Electric,Vadodara,Good,7.0,29150.0,41000
+Royal Enfield,Petrol,Vadodara,Fair,8.0,64314.0,53500
+Hero,Petrol,Rajkot,Excellent,9.0,36019.0,34000
+Honda,Electric,Vadodara,Fair,6.0,72351.0,44000
+Hero,Electric,Surat,Good,6.0,,44500
+TVS,Petrol,Ahmedabad,,7.0,39914.0,35000
+Honda,Electric,Surat,Poor,7.0,34066.0,34500
+Royal Enfield,Petrol,Surat,Good,8.0,63720.0,62500
+Hero,Petrol,Rajkot,Good,5.0,,38500
+Bajaj,Petrol,Vadodara,Poor,7.0,42717.0,21000
+TVS,Petrol,Rajkot,Poor,12.0,95937.0,15500
+Bajaj,Petrol,Ahmedabad,,8.0,48366.0,31500
+,Petrol,Ahmedabad,Fair,9.0,90065.0,21500
+Hero,Petrol,Vadodara,Fair,7.0,66093.0,25000
+Hero,Petrol,Ahmedabad,Fair,10.0,66848.0,25500
+Hero,Petrol,Rajkot,Excellent,12.0,27709.0,25000
+Hero,Petrol,Rajkot,Good,4.0,34812.0,43000
+Royal Enfield,Petrol,Vadodara,Excellent,7.0,43139.0,78000
+Bajaj,Electric,Ahmedabad,,2.0,8540.0,60000
+Royal Enfield,Petrol,Rajkot,Excellent,4.0,3117.0,107500
+Honda,Electric,Rajkot,Poor,4.0,26725.0,41000
+Bajaj,Petrol,Surat,Excellent,12.0,105081.0,24000
+Hero,Petrol,Rajkot,,9.0,29269.0,14000
+TVS,Petrol,Vadodara,,11.0,84149.0,18500
+Royal Enfield,Petrol,Surat,Poor,3.0,17327.0,79000
+Hero,Petrol,Ahmedabad,Good,5.0,38926.0,43000
+Bajaj,Petrol,Ahmedabad,Good,8.0,65080.0,36500
+Hero,Petrol,Rajkot,Poor,3.0,21114.0,33500
+Bajaj,Petrol,Vadodara,Fair,10.0,74776.0,24000
+Hero,Electric,Surat,Fair,2.0,26589.0,52500
+Bajaj,Electric,Vadodara,Fair,7.0,43613.0,32500
+Royal Enfield,Electric,Surat,,5.0,,74000
+Royal Enfield,Petrol,Vadodara,Good,12.0,70927.0,41000
+Bajaj,Petrol,Surat,Excellent,7.0,45118.0,41500
+Bajaj,Petrol,Rajkot,Poor,11.0,102420.0,21000
+Royal Enfield,Petrol,Surat,,10.0,275236.0,46500
+Bajaj,Petrol,Surat,,12.0,98902.0,19500
+TVS,Petrol,Surat,Poor,9.0,123759.0,28000
+Honda,Petrol,Rajkot,Poor,10.0,59790.0,23000
+TVS,Electric,Rajkot,Good,2.0,21712.0,57500
+Royal Enfield,Petrol,Rajkot,Excellent,6.0,36101.0,86000
+Royal Enfield,Electric,Vadodara,Good,4.0,40363.0,104500
+Hero,Petrol,Rajkot,Good,12.0,126932.0,21500
+Royal Enfield,Electric,Rajkot,Good,10.0,119203.0,58500
+Bajaj,Petrol,Surat,,10.0,67905.0,26500
+Bajaj,Petrol,Vadodara,Excellent,5.0,,45500
+Honda,Petrol,Surat,Good,6.0,75927.0,38500
+Royal Enfield,Petrol,Ahmedabad,Good,11.0,73847.0,53500
+TVS,Petrol,Ahmedabad,Good,3.0,21162.0,56500
+Hero,Petrol,Vadodara,,5.0,38967.0,43000
+Honda,Electric,Ahmedabad,Excellent,,106707.0,33000
+Royal Enfield,Petrol,Rajkot,Excellent,1.0,,140500
+Royal Enfield,Petrol,Ahmedabad,Excellent,11.0,109215.0,55500
+Hero,Petrol,Vadodara,Fair,8.0,60049.0,23500
+TVS,Petrol,Ahmedabad,Good,12.0,102760.0,26000
+TVS,Petrol,Rajkot,Good,2.0,10343.0,49500
+TVS,Petrol,Ahmedabad,Excellent,1.0,9257.0,76500
+TVS,Petrol,Vadodara,Good,8.0,61809.0,29500
+Honda,Petrol,Rajkot,Excellent,2.0,13820.0,64500
+Honda,Petrol,Vadodara,Good,7.0,66140.0,41000
+TVS,Petrol,Surat,Excellent,9.0,61843.0,31500
+TVS,Petrol,Vadodara,Poor,10.0,75977.0,15500
+Hero,Electric,Rajkot,Good,7.0,60958.0,37500
+TVS,Electric,Rajkot,Fair,12.0,95103.0,15000
+Royal Enfield,Petrol,Vadodara,Excellent,1.0,8816.0,142500
+Bajaj,Petrol,Surat,Good,6.0,47772.0,42000
+Honda,Petrol,Surat,,6.0,60427.0,47500
+Hero,Petrol,Vadodara,Fair,6.0,48469.0,34500
+Royal Enfield,Petrol,Ahmedabad,Good,8.0,53163.0,69500
+TVS,Petrol,Ahmedabad,Excellent,7.0,77253.0,35500
+TVS,Petrol,Vadodara,Excellent,2.0,18472.0,57500
+Hero,Petrol,Vadodara,Poor,10.0,69035.0,19500
+Hero,Petrol,Surat,Fair,9.0,79074.0,18500
+Royal Enfield,Petrol,Rajkot,Good,3.0,,99000
+TVS,Electric,Rajkot,Fair,12.0,113053.0,18500
+Hero,Petrol,Vadodara,Excellent,3.0,21234.0,48500
+Honda,Petrol,Vadodara,Good,5.0,48851.0,48000
+Royal Enfield,Petrol,Surat,Excellent,2.0,21789.0,121000
+Honda,Petrol,Surat,Poor,4.0,44271.0,39500
+Royal Enfield,Petrol,Rajkot,Fair,11.0,135488.0,35500
+Honda,Petrol,Surat,,7.0,52060.0,40000
+Hero,Petrol,Rajkot,Good,3.0,,47500
+Royal Enfield,Petrol,Rajkot,Good,3.0,24227.0,94500
+TVS,Petrol,Vadodara,Fair,2.0,18912.0,48500
+Hero,Petrol,Vadodara,Excellent,5.0,40784.0,43500
+Honda,Electric,Ahmedabad,Fair,12.0,98701.0,25500
+TVS,Petrol,Rajkot,Poor,,,17000
+Hero,Petrol,Rajkot,Fair,2.0,11760.0,50500
+Royal Enfield,Petrol,Vadodara,Fair,2.0,19036.0,98000
+TVS,Petrol,Surat,Excellent,6.0,33115.0,46000
+Royal Enfield,Petrol,Rajkot,Fair,3.0,19314.0,83000
+Bajaj,Petrol,Ahmedabad,Good,5.0,25151.0,48000
+Honda,Petrol,Surat,Fair,2.0,12090.0,55000
+Bajaj,Petrol,Ahmedabad,Fair,10.0,10661.0,28000
+TVS,Electric,Surat,Good,4.0,20690.0,58000
+Hero,Petrol,Vadodara,Excellent,2.0,15177.0,56500
+TVS,Petrol,Surat,Fair,4.0,15990.0,43000
+Hero,Electric,Surat,Excellent,3.0,27480.0,65000
+TVS,Petrol,Vadodara,,4.0,39801.0,45500
+Royal Enfield,Petrol,Surat,Excellent,3.0,29260.0,119500
+Bajaj,Petrol,Ahmedabad,Fair,5.0,47794.0,43000
+TVS,Petrol,Rajkot,Excellent,3.0,25358.0,61500
+Hero,Petrol,Surat,Fair,8.0,90248.0,25500
+TVS,Electric,Ahmedabad,,2.0,15687.0,60000
+Honda,Electric,Ahmedabad,Excellent,8.0,65460.0,49000
+TVS,Petrol,Vadodara,,10.0,41576.0,17500
+Bajaj,Petrol,Surat,Good,12.0,37195.0,25500
+Bajaj,Petrol,Rajkot,Fair,,17946.0,30000
+TVS,Petrol,Ahmedabad,Good,4.0,30079.0,49500
+Hero,Electric,Vadodara,Excellent,5.0,8429.0,50500
+Honda,Electric,Vadodara,Good,6.0,59992.0,54000
+Royal Enfield,Petrol,Ahmedabad,Fair,10.0,79961.0,40000
+Royal Enfield,Petrol,Rajkot,,8.0,68790.0,58000
+Bajaj,Petrol,Ahmedabad,Excellent,2.0,17466.0,64000
+Hero,Petrol,Surat,Fair,8.0,44382.0,26000
+Hero,Petrol,Vadodara,Fair,8.0,87364.0,22000
+Honda,Petrol,Vadodara,Poor,9.0,66139.0,26500
+Hero,Petrol,Rajkot,Good,9.0,90286.0,26000
+Bajaj,Petrol,Surat,,10.0,27647.0,24500
+TVS,Petrol,Ahmedabad,Fair,3.0,28721.0,45000
+,Electric,Ahmedabad,Fair,,44243.0,43000
+TVS,Petrol,Surat,Good,2.0,24155.0,53500
+Royal Enfield,Petrol,Surat,Good,,21580.0,114500
+Hero,Petrol,Vadodara,Poor,10.0,65664.0,15500
+Hero,Petrol,Ahmedabad,Good,3.0,16226.0,45500
+Honda,Electric,Rajkot,Good,12.0,106850.0,25500
+Bajaj,Petrol,Vadodara,,2.0,22123.0,42500
+,Petrol,Surat,Good,3.0,17050.0,58000
+Royal Enfield,Petrol,Surat,Fair,9.0,64907.0,49000
+Royal Enfield,Petrol,Vadodara,Poor,4.0,23710.0,68000
+Royal Enfield,Petrol,Ahmedabad,Fair,,139716.0,33500
+Hero,Petrol,Vadodara,Good,8.0,6574.0,30500
+Hero,Petrol,Ahmedabad,Fair,12.0,125292.0,17000
+Bajaj,Petrol,Ahmedabad,Poor,7.0,75321.0,24500
+Honda,Electric,Surat,Fair,10.0,85924.0,34000
+Royal Enfield,Petrol,Surat,Fair,6.0,48959.0,69000
+Royal Enfield,Electric,Ahmedabad,Excellent,10.0,65416.0,67000
+Hero,Petrol,Surat,Good,1.0,3130.0,58500
+Royal Enfield,Petrol,Vadodara,Poor,12.0,71484.0,32000
+Royal Enfield,Petrol,Ahmedabad,Excellent,11.0,66762.0,56500
+Royal Enfield,Petrol,Vadodara,Fair,6.0,38261.0,70000
+TVS,Petrol,Ahmedabad,,7.0,43552.0,38000
+TVS,Petrol,Surat,Good,,81573.0,28000
+,Petrol,Rajkot,Good,4.0,,47500
+Hero,Petrol,Ahmedabad,Excellent,5.0,42105.0,47500
+TVS,Petrol,Ahmedabad,Excellent,9.0,61885.0,34500
+TVS,Electric,Rajkot,,1.0,7240.0,71500
+TVS,Petrol,Rajkot,,10.0,92488.0,23000
+Bajaj,Petrol,Rajkot,Good,1.0,5949.0,61500
+Honda,Petrol,Ahmedabad,Excellent,11.0,95196.0,32000
+Royal Enfield,Petrol,Vadodara,Fair,12.0,257191.0,30000
+Bajaj,Electric,Ahmedabad,Fair,3.0,,54000
+Royal Enfield,Petrol,Rajkot,Good,8.0,47436.0,67500
+Hero,Petrol,Vadodara,Fair,10.0,,20500
+Bajaj,Electric,Rajkot,Poor,5.0,34863.0,29500
+Hero,Petrol,Surat,Good,10.0,,18500
+Royal Enfield,Petrol,Vadodara,Good,2.0,18009.0,113000
+TVS,Petrol,Ahmedabad,Poor,7.0,68597.0,21000
+Honda,Petrol,Ahmedabad,Fair,4.0,33705.0,52000
+Hero,Electric,Rajkot,Good,10.0,88876.0,34000
+Bajaj,Petrol,Rajkot,Fair,6.0,56506.0,31000
+TVS,Electric,Surat,Fair,9.0,78357.0,30000
+TVS,Petrol,Ahmedabad,Good,2.0,17303.0,53500
+Royal Enfield,Petrol,Rajkot,Fair,11.0,113092.0,39000
+TVS,Petrol,Ahmedabad,Good,5.0,33326.0,44500
+Hero,Electric,Vadodara,Good,10.0,95824.0,28000
+Honda,Electric,Rajkot,Fair,5.0,,49500
+TVS,Electric,Surat,Excellent,7.0,78945.0,43500
+Honda,Petrol,Rajkot,Fair,12.0,69226.0,14000
+Bajaj,Petrol,Ahmedabad,Good,8.0,75136.0,31500
+Hero,Petrol,Surat,Poor,10.0,85262.0,18000
+Bajaj,Petrol,Ahmedabad,Good,4.0,19622.0,50500
+Bajaj,Petrol,Ahmedabad,Excellent,12.0,280751.0,21000
+Bajaj,Petrol,Rajkot,Fair,12.0,70113.0,19000
+Royal Enfield,Electric,Vadodara,Good,12.0,,45000
+,Petrol,Vadodara,Good,,55233.0,24500
+Bajaj,Petrol,Rajkot,Good,7.0,,29500
+Bajaj,Petrol,Vadodara,Poor,6.0,84222.0,30500
+TVS,Electric,Ahmedabad,Good,9.0,112756.0,34500
+TVS,Petrol,Ahmedabad,Good,4.0,,49000
+Bajaj,Petrol,Ahmedabad,Fair,8.0,69560.0,26000
+Honda,Petrol,Rajkot,,1.0,9350.0,74000
+TVS,Petrol,Ahmedabad,Excellent,3.0,,57000
+Bajaj,Electric,Ahmedabad,Fair,12.0,97158.0,22000
+Honda,Petrol,Vadodara,Fair,11.0,119554.0,25000
+Bajaj,Petrol,Vadodara,Good,8.0,262146.0,22000
+TVS,Petrol,Ahmedabad,Fair,1.0,6233.0,61000
+TVS,Petrol,Vadodara,Fair,12.0,135420.0,15000
+Bajaj,Petrol,Ahmedabad,Good,10.0,94448.0,28500
+Bajaj,Petrol,Surat,Excellent,12.0,162681.0,20000
+TVS,Petrol,Vadodara,Good,5.0,28924.0,38500
+Bajaj,Petrol,Vadodara,Fair,1.0,11959.0,55500
+TVS,Petrol,Ahmedabad,Excellent,4.0,26134.0,58500
+Hero,Electric,Ahmedabad,Fair,5.0,27574.0,44500
+Bajaj,Petrol,Ahmedabad,Good,12.0,96914.0,22500
+TVS,Petrol,Surat,Excellent,10.0,79824.0,28500
+TVS,Petrol,Vadodara,Good,11.0,78885.0,21500
+Bajaj,Petrol,Vadodara,Good,6.0,32340.0,40000
+Royal Enfield,Petrol,Surat,,3.0,41165.0,116000
+Hero,Petrol,Surat,,1.0,10916.0,61000
+Hero,Petrol,Rajkot,Fair,12.0,110402.0,15500
+TVS,Petrol,Rajkot,Good,12.0,132412.0,24000
+Hero,Petrol,Surat,Poor,7.0,58585.0,28500
+Hero,Petrol,Rajkot,Good,9.0,40489.0,24500
+Royal Enfield,Petrol,Vadodara,Fair,5.0,29969.0,81000
+TVS,Petrol,Ahmedabad,Good,5.0,34916.0,43000
+Hero,Electric,Ahmedabad,Good,1.0,8222.0,69000
+Honda,Petrol,Vadodara,Poor,7.0,41295.0,33500
+Hero,Petrol,Ahmedabad,Excellent,8.0,59273.0,28000
+Honda,Petrol,Ahmedabad,Good,5.0,46621.0,46000
+Royal Enfield,Petrol,Rajkot,Fair,11.0,91341.0,37000
+Honda,Petrol,Vadodara,Poor,6.0,,30500
+Royal Enfield,Petrol,Vadodara,Fair,8.0,,42500
+TVS,Petrol,Rajkot,Excellent,8.0,69318.0,27000
+Hero,Petrol,Ahmedabad,Good,2.0,22494.0,54500
+Honda,Petrol,Vadodara,Good,1.0,10283.0,72000
+Hero,Petrol,Rajkot,Poor,4.0,31117.0,34000
+TVS,Electric,Surat,Good,3.0,11827.0,57500
+TVS,Petrol,Rajkot,Good,2.0,19891.0,56000
+Bajaj,Petrol,Surat,Good,1.0,12305.0,57500
+Hero,Petrol,Vadodara,Good,,34849.0,50000
+TVS,Petrol,Rajkot,Good,10.0,,27000
+TVS,Petrol,Ahmedabad,Poor,1.0,6123.0,45500
+Hero,Petrol,Vadodara,,7.0,24458.0,23000
+Royal Enfield,Electric,Rajkot,Poor,6.0,34878.0,65500
+TVS,Petrol,Vadodara,Poor,,14372.0,42500
+Royal Enfield,Petrol,Ahmedabad,Poor,2.0,18390.0,86000
+Bajaj,Petrol,Surat,Poor,5.0,44234.0,36000
+Hero,Petrol,Surat,Excellent,2.0,14499.0,57500
+Bajaj,Petrol,Rajkot,Fair,11.0,95834.0,22000
+Royal Enfield,Electric,Surat,Good,,93520.0,62500
+Hero,Petrol,Rajkot,Good,8.0,102931.0,28500
+Honda,Electric,Vadodara,,4.0,29611.0,62500
+Bajaj,Petrol,Surat,Poor,11.0,,18000
+Honda,Electric,Surat,Fair,6.0,29498.0,46000
+TVS,Petrol,Surat,Fair,3.0,17138.0,47000
+Honda,Petrol,Rajkot,Excellent,12.0,125681.0,23000
+Royal Enfield,Electric,Ahmedabad,Fair,6.0,49219.0,82500
+Bajaj,Petrol,Vadodara,Fair,11.0,,24000
+Honda,Petrol,Vadodara,,11.0,137816.0,13500
+Hero,Petrol,Vadodara,Good,5.0,44358.0,45500
+Hero,Petrol,Rajkot,Excellent,9.0,45574.0,32000
+Bajaj,Petrol,Surat,Good,4.0,35953.0,43500
+TVS,Electric,Surat,Fair,9.0,73765.0,31000
+Royal Enfield,Petrol,Vadodara,Good,6.0,32600.0,77500
+Royal Enfield,Petrol,Ahmedabad,Good,10.0,64900.0,52000
+Honda,Petrol,Vadodara,Good,6.0,45076.0,41500
+Honda,Electric,Surat,Good,4.0,40631.0,64000
+Bajaj,Petrol,Rajkot,Good,5.0,52912.0,41000
+Bajaj,Petrol,Surat,Fair,,,16500
+Royal Enfield,Electric,Rajkot,Fair,10.0,105438.0,46000
+Hero,Electric,Vadodara,Poor,3.0,18840.0,39500
+Royal Enfield,Petrol,Rajkot,Fair,6.0,67320.0,65000
+TVS,Petrol,Rajkot,Fair,,98400.0,19500
+Bajaj,Petrol,Vadodara,Poor,6.0,44844.0,27000
+Royal Enfield,Petrol,Surat,Fair,6.0,49310.0,67000
+Hero,Petrol,Rajkot,Good,4.0,21612.0,46000
+Honda,Petrol,Surat,Excellent,1.0,11526.0,87000
+Bajaj,Petrol,Surat,Poor,12.0,111233.0,20000
+,Petrol,Rajkot,Fair,7.0,76976.0,32000
+Royal Enfield,Petrol,Vadodara,Excellent,5.0,38309.0,94000
+Honda,Electric,Rajkot,Fair,4.0,34071.0,60000
+TVS,Petrol,Vadodara,Excellent,,9756.0,72500
+Honda,Petrol,Ahmedabad,Fair,6.0,52016.0,38000
+Bajaj,Petrol,Ahmedabad,Good,3.0,15744.0,58500
+TVS,Petrol,Rajkot,Poor,7.0,60324.0,31000
+Bajaj,Electric,Ahmedabad,Good,10.0,,28500
+TVS,Electric,Surat,Excellent,8.0,99985.0,39500
+Honda,Petrol,Rajkot,Fair,1.0,5255.0,64500
+Honda,Petrol,Surat,Good,9.0,88525.0,31500
+Honda,Petrol,Surat,Good,2.0,9297.0,64000
+Bajaj,Petrol,Ahmedabad,Excellent,11.0,112756.0,29000
+TVS,Petrol,Vadodara,Good,1.0,7564.0,61000
+Hero,Petrol,Vadodara,Good,12.0,124435.0,14000
+TVS,Petrol,Ahmedabad,,,54939.0,41500
+Honda,Petrol,Rajkot,Poor,9.0,59982.0,26500
+Royal Enfield,Petrol,Rajkot,Good,5.0,48525.0,76000
+Honda,Petrol,Vadodara,Fair,2.0,17774.0,57000
+Bajaj,Petrol,Ahmedabad,Fair,5.0,50348.0,38000
+Hero,Electric,Vadodara,Fair,,101226.0,27500
+Royal Enfield,Petrol,Surat,Excellent,1.0,5072.0,141500
+Bajaj,Petrol,Rajkot,Excellent,2.0,19729.0,63500
+Honda,Petrol,Rajkot,Excellent,10.0,90364.0,30000
+Honda,Electric,Vadodara,,12.0,58422.0,28500
+Bajaj,Petrol,Ahmedabad,Excellent,1.0,7117.0,79000
+Honda,Petrol,Ahmedabad,Good,3.0,11259.0,61500
+Hero,Petrol,Vadodara,Excellent,7.0,30628.0,36000
+TVS,Petrol,Ahmedabad,Good,11.0,78262.0,22500
+Hero,Petrol,Vadodara,Fair,6.0,19303.0,32000
+TVS,Petrol,Surat,Excellent,12.0,169946.0,22500
+Royal Enfield,Petrol,Rajkot,Good,4.0,44246.0,87000
+Hero,Petrol,Vadodara,Excellent,8.0,81772.0,33000
+Bajaj,Electric,Ahmedabad,Excellent,1.0,5866.0,86500
+TVS,Petrol,Rajkot,Good,2.0,,56500
+TVS,Petrol,Rajkot,Good,3.0,26074.0,53500
+Honda,Petrol,Rajkot,Poor,9.0,81387.0,25000
+TVS,Petrol,Vadodara,Fair,5.0,32565.0,33000
+Honda,Petrol,Surat,Fair,2.0,10617.0,55500
+TVS,Electric,Rajkot,Fair,6.0,28781.0,32500
+TVS,Electric,Vadodara,Fair,4.0,27452.0,48500
+Royal Enfield,Petrol,Surat,Fair,11.0,,40000
+Hero,Electric,Vadodara,Good,7.0,50631.0,33000
+Bajaj,Petrol,Vadodara,Excellent,9.0,57453.0,33000
+Hero,Petrol,Ahmedabad,Good,11.0,112189.0,19500
+Bajaj,Electric,Surat,Fair,5.0,31994.0,41500
+,Electric,Ahmedabad,,7.0,,81500
+Hero,Petrol,Surat,Good,5.0,,39500
+Hero,Petrol,Ahmedabad,Good,12.0,83046.0,21000
+Honda,Petrol,Rajkot,Fair,12.0,251590.0,19000
+Hero,Petrol,Rajkot,Fair,10.0,84939.0,20500
+Hero,Petrol,Vadodara,Poor,12.0,82652.0,18000
+,Petrol,Ahmedabad,Poor,10.0,76787.0,22500
+TVS,Electric,Vadodara,Fair,9.0,63190.0,23500
+Bajaj,Petrol,Ahmedabad,Good,9.0,63636.0,29000
+Honda,Petrol,Surat,,12.0,73525.0,25000
+,Petrol,Ahmedabad,Good,12.0,75340.0,22500
+Honda,Petrol,Vadodara,Poor,9.0,60590.0,26000
+Hero,Electric,Surat,Fair,5.0,65757.0,36500
+TVS,Petrol,Ahmedabad,Poor,1.0,5017.0,49500
+Bajaj,Petrol,Vadodara,Excellent,5.0,36197.0,42500
+Hero,Petrol,Ahmedabad,Fair,12.0,53675.0,19500
+Hero,Petrol,Vadodara,Good,2.0,13886.0,54000
+TVS,Petrol,Rajkot,Poor,9.0,90021.0,14000
+Hero,Petrol,Vadodara,Excellent,6.0,65495.0,36000
+Bajaj,Petrol,Ahmedabad,Poor,4.0,41002.0,37000
+TVS,Electric,Ahmedabad,Poor,7.0,81473.0,27000
+,Petrol,Surat,Good,,,25500
+Honda,Electric,Surat,Good,7.0,62286.0,48500
+Bajaj,Petrol,Vadodara,Good,10.0,112827.0,28500
+TVS,Petrol,Vadodara,Poor,9.0,47108.0,18000
+Hero,Petrol,Rajkot,Fair,5.0,39613.0,34000
+,Electric,Rajkot,Good,9.0,79953.0,37500
+Bajaj,Petrol,Surat,Excellent,5.0,38820.0,49500
+TVS,Electric,Rajkot,Excellent,2.0,26779.0,69000
+Honda,Petrol,Surat,Good,3.0,24723.0,58500
+Hero,Petrol,Vadodara,Good,7.0,39802.0,40500
+TVS,Petrol,Ahmedabad,,4.0,33016.0,53500
+Royal Enfield,Petrol,Vadodara,Good,10.0,82180.0,51000
+Royal Enfield,Petrol,Surat,Good,8.0,70049.0,63000
+TVS,Petrol,Surat,Poor,7.0,52131.0,25500
+Hero,Petrol,Vadodara,Excellent,,58854.0,36500
+,Petrol,Ahmedabad,Excellent,11.0,,27500
+,Petrol,Ahmedabad,Good,10.0,72600.0,23500
+Hero,Electric,Ahmedabad,Excellent,9.0,50253.0,37000
+Bajaj,Petrol,Surat,,4.0,36535.0,53500

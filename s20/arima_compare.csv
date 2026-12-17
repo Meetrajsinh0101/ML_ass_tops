@@ -1,0 +1,5 @@
+model,fitted_on,order,test_rmse
+AR(2),log-differenced series,"(2, 0, 0)",91.68
+MA(2),log-differenced series,"(0, 0, 2)",78.7
+"ARMA(1,1)",log-differenced series,"(1, 0, 1)",89.22
+"ARIMA(1,1,1)",log series,"(1, 1, 1)",126.16

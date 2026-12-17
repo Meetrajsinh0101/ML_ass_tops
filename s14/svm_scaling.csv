@@ -1,0 +1,3 @@
+features,test_accuracy,train_time_s
+raw,0.951,1.2391
+scaled,0.986,0.0038

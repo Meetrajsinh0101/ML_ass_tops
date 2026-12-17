@@ -1,0 +1,6 @@
+feature,importance
+credit_score,0.2604
+loan_amount_inr,0.1922
+monthly_income_inr,0.1772
+age,0.1467
+tenure_months,0.0763

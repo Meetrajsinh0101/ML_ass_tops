@@ -1,0 +1,5 @@
+series,adf_statistic,p_value,stationary
+raw,0.8154,0.9919,False
+log,-1.717,0.4224,False
+log + diff(1),-2.7171,0.0711,False
+log + diff(1) + diff(12),-4.4433,0.0002,True

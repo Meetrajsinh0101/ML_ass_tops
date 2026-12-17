@@ -1,0 +1,4 @@
+method,precision,recall,f1
+tuned RF as is,0.575,0.1533,0.2421
+class_weight='balanced',0.3984,0.34,0.3669
+SMOTE (train only),0.3537,0.3867,0.3694

@@ -1,0 +1,4 @@
+model,train_accuracy,test_accuracy,fit_predict_time_s
+GaussianNB,0.8471,0.8289,0.015
+MultinomialNB,0.9072,0.8822,0.0108
+"KNN (k=5, euclidean)",0.9844,0.9644,0.1467

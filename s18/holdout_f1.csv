@@ -1,0 +1,9 @@
+run,test_f1
+random_state=0,0.2566
+random_state=1,0.3143
+random_state=2,0.2736
+random_state=3,0.213
+random_state=4,0.3455
+min,0.213
+max,0.3455
+std,0.0513

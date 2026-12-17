@@ -1,0 +1,4 @@
+kernel,train_accuracy,test_accuracy,n_support_vectors,train_time_s
+linear,0.9906,0.986,34,0.0052
+rbf,0.9789,0.979,96,0.0045
+poly,0.9155,0.9021,136,0.0049

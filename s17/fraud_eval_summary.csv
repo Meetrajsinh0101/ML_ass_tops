@@ -1,0 +1,4 @@
+model,accuracy,recall,roc_auc,pr_auc,log_loss,best_for
+Dummy (prior),0.94,0.0,0.5,0.06,0.227,accuracy
+Logistic Regression,0.94,0.0222,0.7665,0.2381,0.1967,"accuracy, recall, roc_auc, pr_auc, log_loss"
+Random Forest,0.9353,0.0111,0.7651,0.2057,0.2007,none
